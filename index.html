@@ -80,6 +80,7 @@
       <div class="table-window" id="table-window" tabindex="0" aria-label="记忆长桌，可以左右滑动">
         <div class="long-table" id="long-table"></div>
       </div>
+      <button id="read-invitation" class="button text-button" type="button">读生日邀请与保密说明</button>
       <footer class="room-foot">
         <button type="button" id="open-bag" class="bag-button"><span class="paper-bag" aria-hidden="true"><span id="bag-lip"></span></span><span id="bag-count">我的纸袋 · 0</span></button>
         <button id="start-writing" type="button" class="button primary">带去写信</button>
@@ -134,7 +135,7 @@
         <p id="device-hint">草稿只保存在当前设备的这个浏览器里。清理浏览器数据可能会丢失草稿。</p>
       </div>
       <div class="actions editor-actions">
-        <button id="go-review" type="button" class="button primary">选寄出日期</button>
+        <button id="go-review" type="button" class="button primary">把信放上桌</button>
         <button id="save-exit" type="button" class="button outline">保存，改天再写</button>
         <button id="editor-gallery" type="button" class="button text-button">回记忆库</button>
       </div>
@@ -143,13 +144,13 @@
     <section id="review" class="sheet compact" aria-labelledby="review-title" hidden>
       <div class="sheet-head">
         <p class="act-label">第三幕 · 桌边寄信</p><h1 id="review-title">信都放好了。</h1>
-        <p>确认每封信寄给谁。封存以后，要等到选好的日子才能打开。</p>
+        <p>这里是你的草稿。可以再看看三封信各写给谁，并记下希望开信的日子。</p>
       </div>
       <div class="sending-scene" id="sending-scene"><img id="desk-girl" alt="戴粉花的文欣坐在桌旁"><div class="desk-surface"><div id="desk-envelopes"></div></div></div>
       <div class="field">
-        <label for="send-date">寄出日期</label>
+        <label for="send-date">希望开信的日期</label>
         <input id="send-date" type="date" aria-describedby="delivery-time">
-        <p id="delivery-time" class="field-note">当天上午 9 点（北京时间），系统会把原文寄到下列邮箱。</p>
+        <p id="delivery-time" class="field-note">所选日期随草稿保存。当前手机版尚未接通定时邮件。</p>
       </div>
       <div class="field" id="test-delay-field" hidden>
         <label for="test-delay">封存后多少分钟寄出？</label>
