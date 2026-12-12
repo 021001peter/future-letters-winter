@@ -31,7 +31,7 @@
         <p>先别吹蜡烛。借着这点光，看看桌角：有人给你留了三张信纸，收件人的名字你都认识，邮戳上的年份却还没到。</p>
         <p>今晚，先来桌边走一走。捡起几样熟悉的小东西，再把此刻最想留下的话，寄给未来。</p>
         <p>文欣，这里有三张信纸。你写的时候，草稿只保存在你现在用的这台设备上，我从网站后台看不到。你可以写一半就去忙，过几天再回来。</p>
-        <p>你可以先把信写在这里。这个手机版会把草稿加密保存在你手里的设备上，下次用同一个浏览器打开，还可以接着写。</p>
+        <p>你随时可以回来改草稿。等你核对好邮箱、收到封存回执，信就上了时间锁。到你选的那天，系统才会解开它，把原文寄给你指定的人。</p>
         <p>每封信寄给谁，你动笔前就能看到。你想写多少都可以，也可以留白。</p>
         <p class="signature">李宇航</p>
         <div id="preview-note" class="preview-note" hidden></div>
@@ -46,7 +46,7 @@
     <section id="auth" class="sheet compact" aria-labelledby="auth-title" hidden>
       <div class="sheet-head">
         <h1 id="auth-title">文欣亲启</h1>
-        <p>用自己的邮箱验证，就能走进记忆库，打开信纸。</p>
+        <p>请输入自己的长期邮箱，收取六位验证码。验证后还可以核对收件人，再决定是否封存。</p>
       </div>
       <div class="auth-fields">
         <label for="email">你的收信邮箱</label>
@@ -62,7 +62,7 @@
       </div>
       <div class="actions">
         <button id="verify-code" type="button" class="button primary">验证并进入</button>
-        <button id="auth-back" type="button" class="button text-button">回到信封</button>
+        <button id="auth-back" type="button" class="button text-button">返回</button>
       </div>
     </section>
 
@@ -144,22 +144,24 @@
     <section id="review" class="sheet compact" aria-labelledby="review-title" hidden>
       <div class="sheet-head">
         <p class="act-label">第三幕 · 桌边寄信</p><h1 id="review-title">信都放好了。</h1>
-        <p>这里是你的草稿。可以再看看三封信各写给谁，并记下希望开信的日子。</p>
+        <p>确认每封信寄给谁。封存以后，要等到选好的日子才能打开。</p>
       </div>
       <div class="sending-scene" id="sending-scene"><img id="desk-girl" alt="戴粉花的文欣坐在桌旁"><div class="desk-surface"><div id="desk-envelopes"></div></div></div>
       <div class="field">
-        <label for="send-date">希望开信的日期</label>
+        <label for="send-date">寄出日期</label>
         <input id="send-date" type="date" aria-describedby="delivery-time">
-        <p id="delivery-time" class="field-note">所选日期随草稿保存。当前手机版尚未接通定时邮件。</p>
+        <p id="delivery-time" class="field-note">封存成功后，系统会在所选日期北京时间上午 9 点起投递。</p>
       </div>
       <div class="field" id="test-delay-field" hidden>
         <label for="test-delay">封存后多少分钟寄出？</label>
         <input id="test-delay" type="number" min="1" max="1440" step="1" value="1" inputmode="numeric">
         <p class="field-note">从点击「一起发送」开始计时。到点解封后，邮箱收件可能稍晚。</p>
       </div>
+      <p id="delivery-note" class="field-note" role="status"></p>
       <div id="review-list" class="review-list"></div>
       <div class="actions">
         <button id="seal" type="button" class="button primary">确认封存</button>
+        <button id="review-save" type="button" class="button outline">先存草稿</button>
         <button id="review-back" type="button" class="button text-button">回去再写写</button>
       </div>
     </section>
